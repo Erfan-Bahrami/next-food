@@ -5,7 +5,7 @@ import type { Revoiew } from '../../../type/review'
 import { log } from 'node:console'
 async function card() {
     const Fetchusers = async (): Promise<User> => {
-        const res = await fetch("http://localhost:4000/users" , {
+        const res = await fetch( `${process.env.JSON_SERVER_URL}/users` , {
             next: {
                 revalidate: 60
             }
@@ -14,7 +14,7 @@ async function card() {
     }
    
     const FetchReview = async ():Promise<Revoiew> => {
-        const res = await fetch("http://localhost:4000/review", {
+        const res = await fetch( `${process.env.JSON_SERVER_URL}/review`, {
             next: {
                 revalidate: 60
             }
@@ -23,7 +23,7 @@ async function card() {
     }
 
     const FetchProduct = async ():Promise<Products[]> => {
-        const res = await fetch("http://localhost:4000/products" , {
+        const res = await fetch( `${process.env.JSON_SERVER_URL}/products` , {
             next: {
                 revalidate: 60
             }

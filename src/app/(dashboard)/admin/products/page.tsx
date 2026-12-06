@@ -6,7 +6,7 @@ import { DeleteProduct } from "@/components/panel/DeleteProduct";
 import EditProduct from "@/components/panel/EditProduct";
 const  TablesPage = async () => {
   const FetchItems = async ():Promise<Products[]> => {
-    const res = await fetch("http://localhost:4000/products")
+    const res = await fetch(`${process.env.JSON_SERVER_URL}/products`)
     const data : Products[] = await res.json()
 
     return data

@@ -5,7 +5,7 @@ import type { Revoiew } from '../../../../type/review'
 
 async function page() {
   const Getreview = async ():Promise<Revoiew[]> => {
-    const res = await fetch("http://localhost:4000/review" , {
+    const res = await fetch(`${process.env.JSON_SERVER_URL}/review` , {
       next: {
         revalidate: 60
       }

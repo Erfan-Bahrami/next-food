@@ -5,7 +5,7 @@ import Addcategory from '@/components/panel/AddCategory'
 const page = async () => {
 
   const FetchCategory = async (): Promise<Category[]> => {
-    const res = await fetch("http://localhost:4000/categories")
+    const res = await fetch( `${process.env.JSON_SERVER_URL}/categories`)
     const data: Category[] = await res.json()
     return data
   }

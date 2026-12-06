@@ -5,7 +5,7 @@ import Link from 'next/link'
 async function page() {
 
   const GetChef = async (): Promise<Chef[]> => {
-    const res = await fetch("http://localhost:4000/chef" , {
+    const res = await fetch( `${process.env.JSON_SERVER_URL}/chef` , {
       next: {
         revalidate: 60,
       }

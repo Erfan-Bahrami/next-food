@@ -3,7 +3,7 @@ import type { Revoiew } from '../../../../../type/review'
 import DeleteRewio from '@/components/panel/DeleteRewio'
 const page = async () => {
   const FetchRewio = async ():Promise<Revoiew[]> => {
-    const res = await fetch("http://localhost:4000/review")
+    const res = await fetch(` ${process.env.JSON_SERVER_URL}/review`)
     const data : Revoiew[] =  await res.json()
     return data
   }

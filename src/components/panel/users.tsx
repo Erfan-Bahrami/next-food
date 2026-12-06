@@ -8,7 +8,7 @@ import EditUser from "./EdirUser";
 async function users() {
 
     const Fetchusers = async (): Promise<User[]> => {
-        const res = await fetch("http://localhost:4000/users"  , {
+        const res = await fetch(`${process.env.JSON_SERVER_URL}/users`  , {
           cache: "no-store"
         }
        )

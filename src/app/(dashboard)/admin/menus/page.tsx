@@ -4,7 +4,7 @@ import DeleteMenu from '@/components/panel/DeleteMenu'
 import Addmenus from '@/components/panel/Addmenus'
 const menu = async () => {
   const Fetchmenu = async () => {
-    const res = await fetch("http://localhost:4000/menus")
+    const res = await fetch(` ${process.env.JSON_SERVER_URL}/menus`)
     const data: Menu [] = await res.json()
     return data
   }

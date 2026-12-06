@@ -7,7 +7,7 @@ import Menuitem from './menuitem';
 import Link from 'next/link';
 import MenuAutoClose from "./../menuoutoclose"
 const getMenus = async () : Promise<Menu[]> => {
-  const res = await fetch("http://localhost:4000/menus" , {
+  const res = await fetch(`${process.env.JSON_SERVER_URL}/menus`, {
     next:{
       revalidate:86400,
     }

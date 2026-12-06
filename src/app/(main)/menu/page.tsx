@@ -9,7 +9,7 @@ import Countdown from "@/components/countdown";
 async function page() {
 
 const getProducts = async(): Promise<Products[]> => {
-   const res = await fetch("http://localhost:4000/products" , 
+   const res = await fetch(`${process.env.JSON_SERVER_URL}/products` , 
     {
       next: {
         revalidate: 60 ,
@@ -23,7 +23,7 @@ const products = await getProducts()
 console.log(products)
 
 const getCategory = async(): Promise<Category[]> => {
-  const res = await fetch("http://localhost:4000/categories" , {
+  const res = await fetch(  `${process.env.JSON_SERVER_URL}/categories`,  {
     next: {
       revalidate: 60 ,
     }
@@ -35,7 +35,7 @@ const categorys = await getCategory()
 console.log(categorys);
 
 const getgallery = async (): Promise<Gallery[]> => {
-  const res = await fetch("http://localhost:4000/gallery" , {
+  const res = await fetch(`${process.env.JSON_SERVER_URL}/gallery` , {
     next: {
       revalidate: 60,
     }
