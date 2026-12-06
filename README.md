@@ -9,18 +9,23 @@ The project includes a customer-facing website and an administration panel for m
 
  
 🏠 Home-Page
+
 ![Home Page](./docs/screenshots/home.png)
 
 🧾 Menu-Page
+
 ![Menu Page](./docs/screenshots/menu.png)
 
 🛒 Shop-Page
-![Shop Page](./docs/screenshots/Shop.png)
+
+![Shop Page](./docs/screenshots/shop.png)
 
 💬 Comment-Page
+
 ![Comments Page](./docs/screenshots/Comments.png)
 
 🔐 Login-Page
+
 ![Login Page](./docs/screenshots/Login.png)
 
 ### Admin Dashboard
@@ -28,9 +33,11 @@ The project includes a customer-facing website and an administration panel for m
 ![Admin Dashboard](./docs/screenshots/Admin-Dashboard.png)
 
 🍔 Admin-Products-Page
+
 ![Products Management](./docs/screenshots/Admin-Products.png)
 
 🍕 Manage-Products
+
 ![Products Management](./docs/screenshots/Admin-Create-Products.png)
 
 ## ✨ Features
