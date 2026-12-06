@@ -134,6 +134,8 @@ Authentication and data management are implemented for portfolio demonstration a
 
 GitHub: [Erfan-Bahrami](https://github.com/Erfan-Bahrami)
 
+Online Version : https://next-food-beta.vercel.app/
+
 ---
 
 # نسخه فارسی 🇮🇷
@@ -257,6 +259,8 @@ npm run dev
 ## 👨‍💻 توسعه‌دهنده
 
 **عرفان بهرامی**
+
+نسخه آنلاین پروژه : https://next-food-beta.vercel.app/
 
 گیت‌هاب: [Erfan-Bahrami](https://github.com/Erfan-Bahrami)
 
